@@ -1,0 +1,10 @@
+
+src/otpylib_dbrepo/repo_worker/__pycache__/
+
+src/otpylib_dbrepo/adapters/__pycache__/
+
+src/otpylib_dbrepo/__pycache__/
+
+src/otpylib_dbrepo.egg-info/
+
+*.db
